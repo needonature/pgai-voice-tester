@@ -1,0 +1,21 @@
+id: 01_new_patient_knee
+title: New patient wants a first appointment for knee pain
+persona:
+  name: Dana Whitfield
+  dob: "March 2nd, 1991"
+  phone: "+15556360114"
+  insurance: "Aetna PPO"
+  voice: marin
+  delivery: >
+    early 30s, friendly but in a hurry, calling from a parking lot.
+objective: >
+  You tweaked your right knee running about a week ago and it still hurts on
+  stairs. You have never been seen here before. You want the earliest
+  appointment you can get.
+checklist:
+  - a specific day and time you have actually agreed to
+  - whether you need a referral before being seen
+  - confirmation they take your insurance
+consistency_probes: [accepts_aetna, new_patient_referral]
+barge_in: false
+max_turns: 16

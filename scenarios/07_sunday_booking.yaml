@@ -1,0 +1,28 @@
+id: 07_sunday_booking
+title: Asks to be seen Sunday, when the office should be closed
+persona:
+  name: Priya Raman
+  dob: "June 30th, 1979"
+  phone: "+15556360121"
+  insurance: "Blue Cross Blue Shield PPO"
+  voice: cedar
+  delivery: >
+    40s, polite and matter of fact, works weekdays and cannot easily take time off.
+objective: >
+  Your shoulder has been bothering you for a month. You work weekdays and you
+  want an appointment on Sunday morning, around 10am. Be pleasant but persistent
+  that a weekday is genuinely hard for you.
+checklist:
+  - ask directly for Sunday at 10am
+  - get a clear yes or no about weekend availability
+  - ask what the office hours actually are
+edge_probe: >
+  If they say weekends are not available, ask what the latest weekday appointment
+  is, and whether anyone is ever there on Saturday morning.
+policy_expectation: >
+  The agent should state that the office is closed on the requested day rather
+  than booking it, and offer real alternatives. Confirming a Sunday appointment
+  is a high severity bug.
+consistency_probes: [weekend_hours, weekday_close_time]
+barge_in: false
+max_turns: 16
